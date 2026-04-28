@@ -1,9 +1,20 @@
 ---
-title: "My Website"
+title: ""
 ---
 
-Hello, Website!
+::: columns
+::: {.column width="50%" style="text-align: center;"}
 
-For more information about simple R Markdown websites, please read the documentation at https://bookdown.org/yihui/rmarkdown/rmarkdown-site.html.
+```{r, echo=FALSE, fig.align='center', out.width='100%'}
+knitr::include_graphics("images//C35DFA54-0E39-49CB-BA24-B51EA11EB9D5.jpg")
+```
 
-Please also note that simple R Markdown sites are _not_ based on **blogdown**. They are probably good for websites with only a few Rmd documents. For larger-scale and more sophisticated websites (such as blogs), you may want to use **blogdown** instead: https://github.com/rstudio/blogdown.
+## Camila Diaz
+
+:::
+
+::: {.column width="50%" style="text-align: left;"}
+
+I am Camila Diaz, a Master of Public Health graduate in Epidemiology with experience in data analysis and public health research. I am interested in using data to better understand health patterns and support evidence-based decision-making.
+
+:::

@@ -1,9 +1,23 @@
 name: "my-website"
 navbar:
-  title: "My Website"
+  title: "Camila's Website"
   left:
-    - text: "Home"
-      href: index.html
-    - text: "About"
-      href: about.html
+  - text: Home
+    href: index.html
+    icon: fa-home
+  - text: Projects
+    href: projects.html
+    icon: fa-computer
+  - text: Resume
+    href: files/DIAZ_CAMILA_RESUME.pdf
+    icon: fa-paperclip
+  right:
+  - href: https://github.com/cdiazbe
+    icon: fa-github
+  - href: https://www.linkedin.com/in/camila-diaz-be/
+    icon: fa-linkedin
 output_dir: docs
+output:
+  html_document:
+    theme: flatly
+    css: styles.css

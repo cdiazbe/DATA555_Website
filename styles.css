@@ -1,0 +1,39 @@
+/* Navbar */
+.navbar {
+  background-color: #f5dde0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Navbar text */
+.navbar a {
+  color: #000000 !important;
+}
+
+/* Navbar hover */
+.navbar a:hover {
+  color: #f5f1e8 !important;
+}
+
+body {
+  background-color: #f5f1e8; /* soft beige */
+  color: #000000; /* main text black */
+  font-family: sans-serif;
+}
+
+/* Headers */
+h1, h2, h3 {
+  color: #000000;
+}
+
+/* Links - classic blue */
+a {
+  color: #1e66ff;
+  text-decoration: none;
+}
+
+/* Hover - darker blue */
+a:hover {
+  color: #0b3d91;
+  text-decoration: underline;
+}

@@ -1,0 +1,11 @@
+---
+title: "Projects"
+---
+
+### [DATA 550 project](https://github.com/cdiazbe/Pokemon)
+
+Repository analyzing Pokémon battle statistics.
+
+### [DATA 555 project](https://github.com/cdiazbe/DATA555_Dashboard)
+
+Interactive dashboard exploring the relationship between dietary patterns during pregnancy and the risk of preeclampsia.
